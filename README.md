@@ -2,6 +2,7 @@
 
 [![Lean 4](https://img.shields.io/badge/Lean-4.36.0_(Init--only)-blue)](https://lean-lang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![unsolved-science PR #4808](https://img.shields.io/badge/unsolved--science-PR_%234808-brightgreen)](https://github.com/Okidoki9903/unsolved-science/pull/4808)
 
 Standalone pure Lean 4 (`v4.36.0`, `Init`-only, zero external imports, zero custom axioms) resolution of the hexagonal-shape branch of **Problem 5.1** from Eszter K. Horváth, *Islands: from coding theory to enumerative combinatorics and to lattice theory – overview and open problems*, *Miskolc Mathematical Notes*, Vol. 14, No. 3, 2013, pp. 927–939 (`FORM-21194`).
 
